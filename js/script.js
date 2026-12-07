@@ -70,7 +70,7 @@ darkModeIcon.onkeydown = e => {
 
 let savedTheme = null;
 try { savedTheme = localStorage.getItem('theme'); } catch (e) {}
-setDarkMode(savedTheme ? savedTheme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches);
+setDarkMode(savedTheme !== 'light'); // o tema escuro é o padrão
 
 
 /*========== scroll reveal ==========*/
