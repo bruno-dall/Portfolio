@@ -18,7 +18,6 @@ menuIcon.onkeydown = e => {
 /*========== scroll sections active link ==========*/
 let sections = document.querySelectorAll('section[id]');
 let navLinks = document.querySelectorAll('header nav a');
-let header = document.querySelector('.header');
 
 window.onscroll = () => {
     let top = window.scrollY;
@@ -35,9 +34,10 @@ window.onscroll = () => {
         }
     });
 
-
-    /*========== sticky navbar ==========*/
-    header.classList.toggle('sticky', top > 100);
+    // the last section is too short to reach the top, so activate it at the end of the page
+    if (window.innerHeight + top >= document.documentElement.scrollHeight - 2) {
+        navLinks.forEach(navLink => navLink.classList.toggle('active', navLink.getAttribute('href') === '#contact'));
+    }
 
 
     /*========== remove menu icon navbar when click navbar link (scroll) ==========*/
@@ -94,6 +94,38 @@ document.querySelector('#current-year').textContent = new Date().getFullYear();
 const translations = {
     pt: {
         "nav.home": "Início",
+        "services.backend.title": "Back-end &amp; APIs",
+        "services.backend.text": "APIs REST e BFFs com C#/.NET e Python, com MongoDB, SQL, Firebase, Docker e AWS.",
+        "services.ai.title": "IA Generativa",
+        "services.ai.text": "Agentes de IA e chatbots com Amazon Bedrock, e skills do Claude para automatizar tarefas de desenvolvimento.",
+        "featured.flexa.text": "Agenda, alunos, anamnese e financeiro para estúdios de pilates, com aulas recorrentes e acesso para professores.",
+        "featured.runners.text": "App de assessoria de corrida: o treinador monta a planilha, o atleta registra os treinos (com importação de GPX) e os dois acompanham a evolução.",
+        "featured.controla.text": "App de finanças para gastos, cartões e parcelas, com importação de fatura, metas de economia e casa compartilhada.",
+        "projects.nexo.text": "Notas, calendário e reuniões num lugar só, integrado ao Google Calendar, Notion e Jitsi Meet.",
+        "projects.omega.text": "Jogo de tiro em primeira pessoa 3D feito em Godot 4, com modos de mundo aberto e arena.",
+        "nav.experience": "Experiência",
+        "exp.title": "Minha <span>Experiência</span>",
+        "exp.more": "Ver resumo completo",
+        "exp.bmp.name": "BMP Money Plus",
+        "exp.bmp.role": "Desenvolvedor Mobile / Full Stack",
+        "exp.bmp.date": "Mai 2025 – atual",
+        "exp.bmp.short": "Plataforma Flutter white label que gera mais de 200 apps de banco digital.",
+        "exp.bmp.full": "<li>Entreguei <b>Pix MED</b> (Mecanismo Especial de Devolução) e <b>CSAT</b> (pesquisa de satisfação) nos apps.</li><li>Mantive o <b>Hub</b>, central dos apps white label: lojas, status e erros de publicação, cores, logo, Remote Config, feature flags e configurações de SDUI.</li><li>Implementei <b>Server-Driven UI</b> (Drive Design), com telas entregues pelo servidor sem publicar atualização.</li><li>Mantive o <b>BFF em C#/.NET</b>: APIs do app, APIs do SDUI e sincronização dos dados do Hub com o MongoDB.</li><li>Conduzi a entrada de novos parceiros no modelo white label.</li><li>Trabalhei na arquitetura modular em monorepo (Melos): Design System (ds_bmp), Core e Blueprint em pacotes separados, com Clean Architecture e MVVM.</li><li>Consolidei três clientes HTTP em um, com interceptors e certificate pinning em todo o tráfego, registrado em ADR. Migrei a injeção de dependência de Provider para get_it.</li><li>Implementei segurança bancária: pinning dinâmico via Remote Config, MFA, assinatura eletrônica, biometria facial e detecção de root.</li><li>Migrei a observabilidade e o analytics do <b>Datadog para o SigNoz</b>, com Crashlytics.</li><li>Migrei o CI/CD de Azure DevOps para <b>GitHub Actions</b>, com Fastlane e AWS Secrets Manager.</li><li>Escrevi testes unitários, de ViewModel e de widget (mocktail), com monitoramento em produção e correção proativa de performance.</li><li><b>IA generativa:</b> back-end de agentes em C#/.NET sobre Amazon Bedrock (BMP Agents), chatbot com IA no app para clientes tirarem dúvidas e skills do Claude para review de PR, geração de CRUDs com testes, onboarding de parceiros e migração para o novo Design System.</li>",
+        "exp.brasilcard.name": "Brasil Card Visa",
+        "exp.brasilcard.role": "Desenvolvedor Mobile",
+        "exp.brasilcard.date": "Mai 2025 – Nov 2025",
+        "exp.brasilcard.short": "Apps mobile e desktop, integrações de pagamento e publicação nas lojas.",
+        "exp.brasilcard.full": "<li>Desenvolvi soluções de software personalizadas para clientes de diversas indústrias.</li><li>Criei apps mobile e desktop com Flutter, React Native, Java e Swift, com foco em experiência do usuário, desempenho e escalabilidade.</li><li>Implementei integrações com APIs REST, sistemas de pagamento, push notifications e suporte offline.</li><li>Prestei consultoria em arquitetura de software e boas práticas, ajudando clientes a escolher entre apps nativos e multiplataforma.</li><li>Refatorei e otimizei aplicações existentes, com melhor performance e menor consumo de recursos.</li><li>Publiquei apps na App Store, no Google Play e na Microsoft Store, com documentação, relatórios e suporte pós-lançamento.</li><li>Trabalhei com designers, gerentes de projeto e stakeholders para garantir entregas alinhadas às expectativas dos clientes.</li><li>Planejei e implementei um servidor com Apache, Kafka, PHP e JavaScript para APIs e aplicações, com ambientes Docker para hospedar e orquestrar os apps.</li>",
+        "exp.cconet.name": "CCONET Sistemas",
+        "exp.cconet.role": "Desenvolvedor Mobile",
+        "exp.cconet.date": "Set 2022 – Mai 2025",
+        "exp.cconet.short": "Desenvolvimento e publicação de apps iOS e Android, com widgets nativos.",
+        "exp.cconet.full": "<li>Responsável pela gestão, programação e publicação dos apps na App Store e no Google Play, com novas funcionalidades e manutenção em iOS e Android.</li><li>Criei e integrei widgets nativos em Swift e Java, com comunicação com apps React Native e Flutter.</li><li>Implementei assinatura digital, gravação e reprodução de áudio, leitura de QR Code, código de barras e RFID, e suporte offline.</li><li>Desenvolvi e consumi APIs REST, com segurança e desempenho na troca de dados com o back-end.</li><li>Refatorei e modernizei aplicações em Java e Ionic para Flutter e React Native.</li><li>Produzi documentação técnica e relatórios para facilitar a manutenção e a evolução dos projetos.</li><li>Trabalhei com equipes multifuncionais na integração entre os apps e as plataformas de back-end.</li><li>Usei metodologias ágeis (Jira, ClickUp, Kanban) para gerenciar o ciclo de desenvolvimento.</li><li>Dei manutenção e suporte contínuo aos apps, corrigindo bugs e otimizando desempenho e usabilidade.</li><li>Realizei testes e levantei requisitos dos aplicativos.</li><li>Conduzi reuniões estratégicas de melhoria, incluindo a escolha entre desenvolvimento nativo e multiplataforma.</li>",
+        "exp.freelance.name": "StellCore Software",
+        "exp.freelance.role": "Autônomo · Desenvolvedor Flutter Full Stack",
+        "exp.freelance.date": "Jan 2020 – Set 2022",
+        "exp.freelance.short": "Sites e apps sob medida para empresas de diferentes segmentos.",
+        "exp.freelance.full": "<li>Criei sites e apps sob medida para empresas de diferentes segmentos, com foco em performance, escalabilidade e experiência do usuário, seguindo Clean Architecture, SOLID e APIs REST.</li><li><b>Estofaria Cardoso / Smart Estofamentos:</b> gestão de pedidos, controle de produção, comunicação com clientes, site institucional e apps internos de automação.</li><li><b>Kelly Estética:</b> app com agendamento online, histórico de atendimentos, controle financeiro e notificações via WhatsApp.</li><li><b>Stock Regulator:</b> controle de estoque com pedidos, leitura de QR Code e código de barras, controle de gastos e monitoramento de custos.</li><li><b>Unique Combinations:</b> análise fiscal e comercial com dashboard interativo de combinações, descontos, prejuízos e oportunidades de otimização.</li>",
         "nav.about": "Sobre",
         "nav.services": "Serviços",
         "nav.skills": "Skills",
@@ -113,9 +145,9 @@ const translations = {
         "about.cta": "Ver meu GitHub",
         "services.title": "Meus <span>Serviços</span>",
         "services.mobile.title": "Desenvolvimento Mobile",
-        "services.mobile.text": "Apps multiplataforma com Flutter e React Native, além de Android (Kotlin) e iOS (Swift) nativos, construídos com Clean Architecture, BLoC e testes automatizados.",
+        "services.mobile.text": "Apps Android e iOS com Flutter, React Native, Kotlin e Swift, da arquitetura à publicação na App Store e no Google Play.",
         "services.web.title": "Desenvolvimento Web",
-        "services.web.text": "Landing pages e aplicações web responsivas com HTML, CSS, JavaScript e React, com foco em performance e em um layout limpo e acessível.",
+        "services.web.text": "Sites, landing pages e aplicações web com Angular, React, TypeScript e Flutter Web.",
         "services.design.title": "UI &amp; Design Gráfico",
         "services.design.text": "Interfaces, protótipos e identidade visual pensados no usuário, prontos para serem entregues e implementados em código.",
         "portfolio.title": "Outros <span>Projetos</span>",
@@ -134,7 +166,6 @@ const translations = {
         "projects.code": "Código",
         "projects.live": "Ver site",
         "projects.badge": "Online",
-        "featured.flexa.text": "App de gestão para estúdios de Pilates e assessorias de corrida: alunos, agenda com aulas recorrentes, financeiro, múltiplos estúdios e permissões por papel.",
         "featured.orcamentos.text": "App Flutter para cadastrar clientes e dados da empresa e gerar orçamentos em PDF, prontos para imprimir ou compartilhar, construído com Clean Architecture.",
         "featured.stellcore.text": "Site institucional da StellCore Software, empresa de desenvolvimento de software, feito com React, TypeScript, Tailwind e shadcn/ui.",
         "featured.estofaria.text": "Site feito em Flutter Web para uma estofaria de Curitiba, com seções em parallax e formulário de contato gerenciado com BLoC.",

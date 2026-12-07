@@ -21,18 +21,19 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
     <!-- custom css -->
-    <link rel="stylesheet" href="css/style.css?v=20261009">   
+    <link rel="stylesheet" href="css/style.css?v=20261207g">   
 </head>
 
 <body>
 
     <!-- header design -->
-    <header class="header">
+    <header class="header sticky">
         <a href="#home" class="logo">Portfolio.</a>
 
         <nav class="navbar">
             <a href="#home" class="active" data-i18n="nav.home">Home</a>
             <a href="#about" data-i18n="nav.about">About</a>
+            <a href="#experience" data-i18n="nav.experience">Experience</a>
             <a href="#services" data-i18n="nav.services">Services</a>
             <a href="#featured" data-i18n="nav.portfolio">Portfolio</a>
             <a href="#skills" data-i18n="nav.skills">Skills</a>
@@ -68,6 +69,7 @@
             <div class="social-media">
                 <a href="https://github.com/bruno-dall" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
                 <a href="https://www.linkedin.com/in/bruno-dall-41718b168/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="curriculo.html" aria-label="Currículo / CV" title="Currículo / CV"><i class='bx bx-file'></i></a>
             </div>
 
             <a href="#contact" class="btn" data-i18n="home.cta">Contact Me</a>
@@ -129,6 +131,66 @@
         </div>
     </section>
 
+    <!-- experience section design -->
+    <section class="experience" id="experience">
+        <h2 class="heading" data-i18n="exp.title">My <span>Experience</span></h2>
+
+        <div class="experience-container">
+            <details class="experience-box">
+                <summary>
+                    <div class="experience-head">
+                        <div class="experience-logo logo-bmp">BMP</div>
+                        <h3 data-i18n="exp.bmp.name">BMP Money Plus</h3>
+                    </div>
+                    <h4 data-i18n="exp.bmp.role">Mobile / Full Stack Developer</h4>
+                    <span class="experience-date" data-i18n="exp.bmp.date">May 2025 – present</span>
+                    <p data-i18n="exp.bmp.short">White label Flutter platform that generates 200+ digital banking apps.</p>
+                    <span class="experience-more"><em data-i18n="exp.more">See full summary</em> <i class='bx bx-chevron-down'></i></span>
+                </summary>
+                <ul data-i18n="exp.bmp.full"><li>Delivered <b>Pix MED</b> (Special Return Mechanism) and <b>CSAT</b> (satisfaction survey) in the apps.</li><li>Maintained the <b>Hub</b>, the control center of the white label apps: stores, publishing status and errors, colors, logo, Remote Config, feature flags and SDUI settings.</li><li>Implemented <b>Server-Driven UI</b> (Drive Design), with screens delivered by the server without releasing an update.</li><li>Maintained the <b>C#/.NET BFF</b>: app APIs, SDUI APIs and Hub data synchronization with MongoDB.</li><li>Led the onboarding of new partners into the white label model.</li><li>Worked on the modular monorepo architecture (Melos): Design System (ds_bmp), Core and Blueprint as separate packages, with Clean Architecture and MVVM.</li><li>Merged three HTTP clients into one, with interceptors and certificate pinning on all traffic, recorded in an ADR. Migrated dependency injection from Provider to get_it.</li><li>Implemented banking security: dynamic pinning via Remote Config, MFA, electronic signature, facial biometrics and root detection.</li><li>Migrated observability and analytics from <b>Datadog to SigNoz</b>, with Crashlytics.</li><li>Migrated CI/CD from Azure DevOps to <b>GitHub Actions</b>, with Fastlane and AWS Secrets Manager.</li><li>Wrote unit, ViewModel and widget tests (mocktail), with production monitoring and proactive performance fixes.</li><li><b>Generative AI:</b> C#/.NET agent back end on Amazon Bedrock (BMP Agents), an in-app AI chatbot for customer questions and Claude skills for PR review, CRUD generation with tests, partner onboarding and migration to the new Design System.</li></ul>
+            </details>
+            <details class="experience-box">
+                <summary>
+                    <div class="experience-head">
+                        <div class="experience-logo logo-dark"><img class="symbol-brasilcard" src="images/companies/brasilcard.png" alt="Brasil Card"></div>
+                        <h3 data-i18n="exp.brasilcard.name">Brasil Card Visa</h3>
+                    </div>
+                    <h4 data-i18n="exp.brasilcard.role">Mobile Developer</h4>
+                    <span class="experience-date" data-i18n="exp.brasilcard.date">May 2025 – Nov 2025</span>
+                    <p data-i18n="exp.brasilcard.short">Mobile and desktop apps, payment integrations and store publishing.</p>
+                    <span class="experience-more"><em data-i18n="exp.more">See full summary</em> <i class='bx bx-chevron-down'></i></span>
+                </summary>
+                <ul data-i18n="exp.brasilcard.full"><li>Built custom software solutions for clients in several industries.</li><li>Created mobile and desktop apps with Flutter, React Native, Java and Swift, focused on user experience, performance and scalability.</li><li>Implemented REST API and payment system integrations, push notifications and offline support.</li><li>Consulted on software architecture and best practices, helping clients choose between native and cross-platform apps.</li><li>Refactored and optimized existing applications for better performance and lower resource usage.</li><li>Published apps on the App Store, Google Play and Microsoft Store, with documentation, reports and post-launch support.</li><li>Worked with designers, project managers and stakeholders to keep deliveries aligned with client expectations.</li><li>Planned and implemented a server with Apache, Kafka, PHP and JavaScript for APIs and applications, with Docker environments to host and orchestrate the apps.</li></ul>
+            </details>
+            <details class="experience-box">
+                <summary>
+                    <div class="experience-head">
+                        <div class="experience-logo"><img class="symbol-cconet" src="images/companies/cconet.webp" alt="CCONet Sistemas"></div>
+                        <h3 data-i18n="exp.cconet.name">CCONET Sistemas</h3>
+                    </div>
+                    <h4 data-i18n="exp.cconet.role">Mobile Developer</h4>
+                    <span class="experience-date" data-i18n="exp.cconet.date">Sep 2022 – May 2025</span>
+                    <p data-i18n="exp.cconet.short">Development and publishing of iOS and Android apps, with native widgets.</p>
+                    <span class="experience-more"><em data-i18n="exp.more">See full summary</em> <i class='bx bx-chevron-down'></i></span>
+                </summary>
+                <ul data-i18n="exp.cconet.full"><li>Responsible for managing, programming and publishing the apps on the App Store and Google Play, with new features and maintenance on iOS and Android.</li><li>Created and integrated native widgets in Swift and Java, communicating with React Native and Flutter apps.</li><li>Implemented digital signature, audio recording and playback, QR Code, barcode and RFID reading, and offline support.</li><li>Developed and consumed REST APIs, with secure and efficient data exchange with the back end.</li><li>Refactored and modernized Java and Ionic applications into Flutter and React Native.</li><li>Wrote technical documentation and reports to ease project maintenance and evolution.</li><li>Worked with cross-functional teams to integrate the apps with back-end platforms.</li><li>Used agile methodologies (Jira, ClickUp, Kanban) to manage the development cycle.</li><li>Provided continuous maintenance and support, fixing bugs and improving performance and usability.</li><li>Tested the applications and gathered requirements.</li><li>Led strategic improvement meetings, including the choice between native and cross-platform development.</li></ul>
+            </details>
+            <details class="experience-box">
+                <summary>
+                    <div class="experience-head">
+                        <div class="experience-logo"><img class="symbol-stellcore" src="images/companies/stellcore.jpg" alt="StellCore Software"></div>
+                        <h3 data-i18n="exp.freelance.name">StellCore Software</h3>
+                    </div>
+                    <h4 data-i18n="exp.freelance.role">Freelance · Flutter Full Stack Developer</h4>
+                    <span class="experience-date" data-i18n="exp.freelance.date">Jan 2020 – Sep 2022</span>
+                    <p data-i18n="exp.freelance.short">Custom websites and apps for businesses in different industries.</p>
+                    <span class="experience-more"><em data-i18n="exp.more">See full summary</em> <i class='bx bx-chevron-down'></i></span>
+                </summary>
+                <ul data-i18n="exp.freelance.full"><li>Created custom websites and apps for businesses in different industries, focused on performance, scalability and user experience, following Clean Architecture, SOLID and REST APIs.</li><li><b>Estofaria Cardoso / Smart Estofamentos:</b> order management, production control, customer communication, institutional website and internal automation apps.</li><li><b>Kelly Estética:</b> app with online booking, service history, financial control and WhatsApp notifications.</li><li><b>Stock Regulator:</b> inventory control with orders, QR Code and barcode reading, expense control and cost monitoring.</li><li><b>Unique Combinations:</b> fiscal and commercial analysis with an interactive dashboard of combinations, discounts, losses and optimization opportunities.</li></ul>
+            </details>
+        </div>
+    </section>
+
     <!-- services section design -->
     <section class="services" id="services">
         <h2 class="heading" data-i18n="services.title">My <span>Services</span></h2>
@@ -137,14 +199,22 @@
             <div class="services-box">
                 <i class='bx bx-mobile-alt'></i>
                 <h3 data-i18n="services.mobile.title">Mobile Development</h3>
-                <p data-i18n="services.mobile.text">Cross-platform apps with Flutter and React Native, plus native Android (Kotlin) and iOS (Swift),
-                    built on Clean Architecture, BLoC and automated tests.</p>
+                <p data-i18n="services.mobile.text">Android and iOS apps with Flutter, React Native, Kotlin and Swift, from architecture to App Store and Google Play publishing.</p>
             </div>
             <div class="services-box">
                 <i class='bx bx-code-alt'></i>
                 <h3 data-i18n="services.web.title">Web Development</h3>
-                <p data-i18n="services.web.text">Responsive landing pages and web apps with HTML, CSS, JavaScript and React, focused on
-                    performance and a clean, accessible layout.</p>
+                <p data-i18n="services.web.text">Websites, landing pages and web apps with Angular, React, TypeScript and Flutter Web.</p>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-server'></i>
+                <h3 data-i18n="services.backend.title">Back-end &amp; APIs</h3>
+                <p data-i18n="services.backend.text">REST APIs and BFFs with C#/.NET and Python, with MongoDB, SQL, Firebase, Docker and AWS.</p>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-bot'></i>
+                <h3 data-i18n="services.ai.title">Generative AI</h3>
+                <p data-i18n="services.ai.text">AI agents and chatbots with Amazon Bedrock, and Claude skills to automate development tasks.</p>
             </div>
             <div class="services-box">
                 <i class='bx bxs-paint'></i>
@@ -161,11 +231,33 @@
 
         <div class="portfolio-container">
             <div class="portfolio-box">
-                <img loading="lazy" src="images/projects/flexa.svg" alt="Flexa">
+                <img loading="lazy" src="images/projects/flexa-pilates.svg" alt="Flexa Pilates">
 
                 <div class="portfolio-layer">
-                    <h4>Flexa</h4>
-                    <p data-i18n="featured.flexa.text">Management app for Pilates studios and running coaching: students, schedule with recurring classes, finances, multiple studios and role-based access.</p>
+                    <h4>Flexa Pilates</h4>
+                    <p data-i18n="featured.flexa.text">Schedule, students, health history and finances for pilates studios, with recurring classes and instructor access.</p>
+                    <div class="portfolio-links">
+                        <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img loading="lazy" src="images/projects/flexa-runners.svg" alt="Flexa Runners">
+
+                <div class="portfolio-layer">
+                    <h4>Flexa Runners</h4>
+                    <p data-i18n="featured.runners.text">Running coaching app: coaches build weekly plans, athletes log workouts (with GPX import) and both track progress.</p>
+                    <div class="portfolio-links">
+                        <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img loading="lazy" src="images/projects/controla-ai.svg" alt="Controla.ai">
+
+                <div class="portfolio-layer">
+                    <h4>Controla.ai</h4>
+                    <p data-i18n="featured.controla.text">Personal finance app for expenses, credit cards and installments, with bank bill import, savings goals and shared household.</p>
                     <div class="portfolio-links">
                         <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
                     </div>
@@ -179,6 +271,7 @@
                     <p data-i18n="featured.orcamentos.text">Flutter app to register clients and company data and generate budgets as PDF, ready to print or share, built with Clean Architecture.</p>
                     <div class="portfolio-links">
                         <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
+                        <a href="https://play.google.com/store/apps/details?id=com.stellcore.orcamento" target="_blank" rel="noopener" aria-label="Orçamentos Online on Google Play"><i class='bx bxl-play-store'></i><span data-i18n="projects.play">Google Play</span></a>
                     </div>
                 </div>
             </div>
@@ -298,6 +391,28 @@
                     </div>
                 </div>
             </div>
+            <div class="portfolio-box">
+                <img loading="lazy" src="images/projects/nexo.svg" alt="Nexo">
+
+                <div class="portfolio-layer">
+                    <h4>Nexo</h4>
+                    <p data-i18n="projects.nexo.text">Notes, calendar and meetings in one place, integrated with Google Calendar, Notion and Jitsi Meet.</p>
+                    <div class="portfolio-links">
+                        <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img loading="lazy" src="images/projects/estacao-omega.svg" alt="Estação Ômega">
+
+                <div class="portfolio-layer">
+                    <h4>Estação Ômega</h4>
+                    <p data-i18n="projects.omega.text">3D first-person shooter made in Godot 4, with open world exploration and arena modes.</p>
+                    <div class="portfolio-links">
+                        <span class="portfolio-private"><i class='bx bx-lock-alt'></i><span data-i18n="projects.private">Private code</span></span>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <div class="portfolio-more">
@@ -358,6 +473,38 @@
             <div class="skill-box">
                 <i class='bx bxl-git'></i>
                 <h4>Git</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-microsoft'></i>
+                <h4>.NET</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bx-hash'></i>
+                <h4>C#</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-angular'></i>
+                <h4>Angular</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-typescript'></i>
+                <h4>TypeScript</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-firebase'></i>
+                <h4>Firebase</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-mongodb'></i>
+                <h4>MongoDB</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-docker'></i>
+                <h4>Docker</h4>
+            </div>
+            <div class="skill-box">
+                <i class='bx bxl-aws'></i>
+                <h4>AWS</h4>
             </div>
         </div>
     </section>
@@ -434,7 +581,7 @@
     <script src="https://unpkg.com/scrollreveal"></script>
 
     <!-- custom js -->
-    <script src="js/script.js?v=20261011"></script>
+    <script src="js/script.js?v=20261207g"></script>
     <script src="js/certificates-data.js?v=20261009"></script>
     <script src="js/certificates.js?v=20261009"></script>
 </body>
