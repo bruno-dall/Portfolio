@@ -1,0 +1,147 @@
+/* Tema inspirado no Duolingo Max, inspirado no Duolingo: um para o modo escuro e outro para o claro. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap');
+
+.dark-mode {
+    --max-gradient: linear-gradient(120deg, #1fd6a0 0%, #268bff 38%, #7b4dff 68%, #e655e8 100%);
+    --bg-color: #0a0b2e;
+    --text-color: #f3f4ff;
+    --main-color: #9d85ff;
+    --shadow-color: rgba(0, 0, 0, .5);
+    --card-color: #151745;
+    --line-color: #2e3170;
+}
+.dark-mode * { font-family: 'Nunito', 'Poppins', sans-serif; }
+.dark-mode .bx,
+.dark-mode .bx::before { font-family: boxicons !important; }
+.dark-mode .header.sticky { border-bottom: 2px solid var(--line-color); box-shadow: none; }
+.dark-mode .logo,
+.dark-mode .heading span,
+.dark-mode .home-content h1 {
+    background: var(--max-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.dark-mode .heading { font-weight: 900; }
+.dark-mode .btn {
+    background: var(--max-gradient);
+    border: 0;
+    border-radius: 1.6rem;
+    box-shadow: 0 .5rem 0 #4a2fb8;
+    font-weight: 900;
+    text-transform: uppercase;
+    transition: transform .1s, box-shadow .1s, filter .2s;
+}
+.dark-mode .btn:hover { background: var(--max-gradient); color: #fff; filter: brightness(1.1); }
+.dark-mode .btn:active { transform: translateY(.5rem); box-shadow: 0 0 0 #4a2fb8; }
+.dark-mode .home-content .social-media a {
+    border: 2px solid var(--line-color);
+    border-radius: 1.4rem;
+    background: var(--card-color);
+    box-shadow: 0 .4rem 0 var(--line-color);
+}
+.dark-mode .home-content .social-media a:hover { background: var(--main-color); border-color: var(--main-color); }
+.dark-mode .services-container .services-box,
+.dark-mode .skill-box,
+.dark-mode .education-box,
+.dark-mode .contact-box,
+.dark-mode .experience-box,
+.dark-mode .cert-container > * {
+    background: var(--card-color);
+    border: 2px solid var(--line-color);
+    border-bottom-width: .6rem;
+    border-radius: 2rem;
+    box-shadow: none;
+    transition: transform .2s, border-color .2s;
+}
+.dark-mode .services-container .services-box:hover,
+.dark-mode .skill-box:hover,
+.dark-mode .contact-box:hover,
+.dark-mode .experience-box:hover {
+    border-color: var(--main-color);
+    box-shadow: none;
+    transform: translateY(-.4rem);
+}
+.dark-mode .experience-box[open]:hover { transform: none; }
+.dark-mode .experience-date,
+.dark-mode .experience-more { color: var(--main-color); }
+.dark-mode .portfolio-container .portfolio-box { border: 2px solid var(--line-color); border-bottom-width: .6rem; }
+.dark-mode .portfolio-box .portfolio-layer { background: linear-gradient(160deg, rgba(10, 11, 46, .9), rgba(108, 76, 241, .96)); }
+.dark-mode .portfolio-badge { background: #58cc02; color: #fff; }
+.dark-mode .footer { background: var(--max-gradient); }
+
+@media (min-width: 769px) {
+    .dark-mode .home .profession-container .overlay {
+        width: 768px;
+        height: 100%;
+        border: 0;
+        background: var(--max-gradient);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 50% 50%);
+    }
+}
+.dark-mode .home .profession-box .profession { border-radius: 1.6rem; padding-left: 1rem; padding-right: 1rem; }
+
+/* o botão do Google Drive fica igual aos outros botões */
+body .btn.btn-outline, body .btn.btn-outline:hover { color: #fff; }
+
+/* o menu cabe em uma linha em janelas médias */
+@media (min-width: 769px) and (max-width: 1100px) {
+    .header .navbar { white-space: nowrap; }
+    .header .navbar a { font-size: 1.25rem; margin-right: 1rem; }
+    .header .logo { font-size: 2rem; }
+}
+
+/* ===== modo claro: estrutura ===== */
+body:not(.dark-mode) * { font-family: 'Nunito', 'Poppins', sans-serif; }
+body:not(.dark-mode) .bx, body:not(.dark-mode) .bx::before { font-family: boxicons !important; }
+body:not(.dark-mode) .header.sticky { border-bottom: 2px solid #d6d9e8; box-shadow: none; }
+body:not(.dark-mode) .heading, body:not(.dark-mode) .home-content h1, body:not(.dark-mode) .logo { font-weight: 900; }
+body:not(.dark-mode) .btn { border: 0; border-radius: 1.6rem; font-weight: 900; text-transform: uppercase; transition: transform .1s, filter .2s; }
+body:not(.dark-mode) .btn:active { transform: translateY(.5rem); }
+body:not(.dark-mode) .home-content .social-media a { border: 2px solid; border-radius: 1.4rem; }
+body:not(.dark-mode) .services-container .services-box,
+body:not(.dark-mode) .skill-box,
+body:not(.dark-mode) .education-box,
+body:not(.dark-mode) .contact-box,
+body:not(.dark-mode) .experience-box,
+body:not(.dark-mode) .cert-container > * { background: #fff; border: 2px solid #d6d9e8; border-bottom: .6rem solid #2a2d6b; border-radius: 2rem; box-shadow: 0 .8rem 2rem var(--shadow-color); transition: transform .2s, border-color .2s; }
+body:not(.dark-mode) .services-container .services-box:hover,
+body:not(.dark-mode) .skill-box:hover,
+body:not(.dark-mode) .contact-box:hover,
+body:not(.dark-mode) .experience-box:hover { border-color: var(--main-color); transform: translateY(-.4rem); }
+body:not(.dark-mode) .experience-box[open]:hover { transform: none; }
+body:not(.dark-mode) .services-box i, body:not(.dark-mode) .skill-box i, body:not(.dark-mode) .contact-box i, body:not(.dark-mode) .education-box > i, body:not(.dark-mode) .experience-date, body:not(.dark-mode) .experience-more { color: var(--main-color); }
+body:not(.dark-mode) .portfolio-container .portfolio-box { border: 2px solid #2a2d6b; border-bottom-width: .6rem; }
+@media (min-width: 769px) {
+    body:not(.dark-mode) .home .profession-container .overlay { width: 768px; height: 100%; border: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 50% 50%); }
+}
+
+/* ===== modo claro: fundo claro com efeitos escuros ===== */
+body:not(.dark-mode) {
+    --bg-color: #eef0f6;
+    --text-color: #1d2040;
+    --main-color: #3730a3;
+    --shadow-color: rgba(20, 22, 70, .14);
+    --deep-gradient: linear-gradient(130deg, #0b5563 0%, #172a73 42%, #2e1a6b 70%, #581c6e 100%);
+}
+body:not(.dark-mode) .logo,
+body:not(.dark-mode) .heading span,
+body:not(.dark-mode) .home-content h1 { background: var(--deep-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+body:not(.dark-mode) .header.sticky { border-bottom-color: #d6d9e8; }
+body:not(.dark-mode) .btn,
+body:not(.dark-mode) .btn:hover { background: var(--deep-gradient); color: #fff; box-shadow: 0 .5rem 0 #0e1038; }
+body:not(.dark-mode) .btn:hover { filter: brightness(1.25); }
+body:not(.dark-mode) .btn:active { box-shadow: 0 0 0 #0e1038; }
+body:not(.dark-mode) .home-content .social-media a { background: #1d2040; border-color: #1d2040; color: #fff; box-shadow: 0 .4rem 0 #0e1038; }
+body:not(.dark-mode) .home-content .social-media a:hover { background: var(--main-color); }
+body:not(.dark-mode) .portfolio-container .portfolio-box { border-color: #2a2d6b; box-shadow: 0 .8rem 2rem var(--shadow-color); }
+body:not(.dark-mode) .portfolio-box .portfolio-layer { background: linear-gradient(160deg, rgba(14, 16, 56, .92), rgba(46, 26, 107, .96)); }
+body:not(.dark-mode) .footer { background: var(--deep-gradient); }
+body:not(.dark-mode) .home .profession-box .circle { border-color: var(--main-color); }
+@media (min-width: 769px) {
+    body:not(.dark-mode) .home .profession-container .overlay { background: var(--deep-gradient); }
+}
+@media (max-width: 768px) {
+    body:not(.dark-mode) .home .profession-container .overlay { border-top-color: #172a73; border-right-color: #172a73; border-bottom-color: #172a73; }
+}
+
