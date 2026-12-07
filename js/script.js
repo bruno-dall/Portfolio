@@ -205,6 +205,7 @@ function setLanguage(lang) {
     });
 
     document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    document.querySelector('#cv-link').href = lang === 'pt' ? 'curriculo.html' : 'curriculo-en.html';
     langFlag.src = lang === 'en' ? 'images/flags/usa_flag.png' : 'images/flags/brazil_flag.png';
     languageIcon.setAttribute('aria-label', lang === 'en' ? 'Mudar para português' : 'Switch to English');
 
