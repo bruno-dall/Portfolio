@@ -2,13 +2,13 @@
 // generated from the public Drive folder; "id" is the Drive file id
 // use "url" instead of "id" for certificates with an official verification page
 const CERTIFICATES = [
-    {"title": "Claude Academy: Claude Platform 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/ed40ce084c3c62545741db5e1fb0f280"},
-    {"title": "Claude Academy: Introduction to Claude Tag", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/bc129ad75f0630fff5799bacbc3e8cf1"},
-    {"title": "Claude Academy: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/62bf87e6a5a8508b548c2bf55606b271"},
-    {"title": "Claude Academy: Claude Code 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/b18c981a59c3bb276076fb71812a5b1e"},
-    {"title": "Claude Academy: Introduction to Claude Cowork", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/0dfeba6ce657c30f56aa39bc888f04ea"},
-    {"title": "Claude Academy: Claude Code in action", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/63109ab258aa9a464cfe30eb4b609559"},
-    {"title": "Certificate of completion: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://verify.skilljar.com/c/ntieikzogm92"},
+    {"title": "Claude Academy: Claude Platform 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/ed40ce084c3c62545741db5e1fb0f280", "seal": "claude-platform-101"},
+    {"title": "Claude Academy: Introduction to Claude Tag", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/bc129ad75f0630fff5799bacbc3e8cf1", "seal": "introduction-to-claude-tag"},
+    {"title": "Claude Academy: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/62bf87e6a5a8508b548c2bf55606b271", "seal": "claude-101"},
+    {"title": "Claude Academy: Claude Code 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/b18c981a59c3bb276076fb71812a5b1e", "seal": "claude-code-101"},
+    {"title": "Claude Academy: Introduction to Claude Cowork", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/0dfeba6ce657c30f56aa39bc888f04ea", "seal": "introduction-to-claude-cowork"},
+    {"title": "Claude Academy: Claude Code in action", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/63109ab258aa9a464cfe30eb4b609559", "seal": "claude-code-in-action"},
+    {"title": "Certificate of completion: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://verify.skilljar.com/c/ntieikzogm92", "seal": "claude-101"},
     {"title": "Canva - Create an e-book with AI support", "provider": "Alura", "category": "design", "degree": false, "id": "1lvQyOYXCnIwtNJ4hLEC2KK53FC2Chcn1"},
     {"title": "Canva - Create digital designs for social media", "provider": "Alura", "category": "design", "degree": false, "id": "1f3h6bPu2lQUVhRQgzA6k3y-ESSF1SNCW"},
     {"title": "Canva - Creating a portfolio, CV and personal card", "provider": "Alura", "category": "design", "degree": false, "id": "1yeBZ4SCY0u6KKAIy7qxvWjcECyd-n1vc"},
