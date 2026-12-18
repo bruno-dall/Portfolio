@@ -49,8 +49,9 @@ Site estático feito com HTML, CSS e JavaScript puro, com:
 
 Os certificados ficam na pasta pública do Google Drive **Certificados**. Para adicionar um novo,
 suba o arquivo no Drive e inclua uma linha em `js/certificates-data.js` com o título, a plataforma (`provider`),
-a categoria (`flutter`, `ios`, `react-native`, `java`, `web`, `design`, `tools`, `data`, `agile`, `soft` ou `other`),
+a categoria (`flutter`, `ios`, `react-native`, `java`, `web`, `design`, `tools`, `ai`, `data`, `agile`, `soft` ou `other`),
 `degree: true` se for uma formação completa e o `id` do arquivo (o trecho entre `/d/` e `/view` do link do Drive).
+Se o certificado tiver página oficial de verificação (ex.: Claude Academy), use `url` com esse link no lugar do `id`.
 
 ## Rodando localmente
 

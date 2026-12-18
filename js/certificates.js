@@ -8,7 +8,8 @@ const certCategories = [
     { key: 'web', icon: 'bx-code-alt', en: 'Web', pt: 'Web' },
     { key: 'design', icon: 'bx-palette', en: 'Design & UX', pt: 'Design & UX' },
     { key: 'tools', icon: 'bx-terminal', en: 'Dev Tools', pt: 'Ferramentas' },
-    { key: 'data', icon: 'bx-bar-chart-alt-2', en: 'Data & AI', pt: 'Dados & IA' },
+    { key: 'ai', icon: 'bx-bot', en: 'AI', pt: 'IA' },
+    { key: 'data', icon: 'bx-bar-chart-alt-2', en: 'Data', pt: 'Dados' },
     { key: 'agile', icon: 'bx-task', en: 'Agile & Kanban', pt: 'Ágil & Kanban' },
     { key: 'soft', icon: 'bx-group', en: 'Soft Skills', pt: 'Soft Skills' },
     { key: 'other', icon: 'bx-award', en: 'Others', pt: 'Outros' },
@@ -77,7 +78,8 @@ function renderCertList() {
     certContainer.innerHTML = visible.map(cert => {
         let category = certCategories.find(cat => cat.key === cert.category);
         let title = escapeHtml(cert.title);
-        return `<a class="cert-box" href="https://drive.google.com/file/d/${cert.id}/view" target="_blank" rel="noopener" aria-label="${texts.open}: ${title}">
+        let link = cert.url || `https://drive.google.com/file/d/${cert.id}/view`;
+        return `<a class="cert-box" href="${link}" target="_blank" rel="noopener" aria-label="${texts.open}: ${title}">
                     <i class='bx ${category.icon} cert-icon'></i>
                     <div class="cert-info">
                         <div class="cert-meta">
