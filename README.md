@@ -37,9 +37,11 @@ Site estático feito com HTML, CSS e JavaScript puro, com:
 ├── css/style.css
 ├── js/script.js              # menu, scroll spy, tema, idioma e animações
 ├── js/certificates-data.js   # lista de certificados (arquivos do Google Drive)
+├── js/certificates-seals.js  # selo de cada certificado (regras por título)
 ├── js/certificates.js        # filtros e lista da seção de certificados
 └── images/
     ├── projects/             # capas SVG dos projetos
+    ├── seals/                # selos da Claude Academy e logos das tecnologias
     ├── flags/                # bandeiras do seletor de idioma
     ├── home.png
     └── about.png
@@ -52,6 +54,9 @@ suba o arquivo no Drive e inclua uma linha em `js/certificates-data.js` com o t�
 a categoria (`flutter`, `ios`, `react-native`, `java`, `web`, `design`, `tools`, `ai`, `data`, `agile`, `soft` ou `other`),
 `degree: true` se for uma formação completa e o `id` do arquivo (o trecho entre `/d/` e `/view` do link do Drive).
 Se o certificado tiver página oficial de verificação (ex.: Claude Academy), use `url` com esse link no lugar do `id`.
+
+O selo de cada certificado é escolhido pelo título, nas regras de `js/certificates-seals.js` (logo da tecnologia ou ícone do tema).
+Se houver um selo oficial, salve a imagem em `images/seals/` (`.webp`) e informe o nome dela em `seal`.
 
 ## Rodando localmente
 

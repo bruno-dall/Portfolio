@@ -80,7 +80,7 @@ function renderCertList() {
         let title = escapeHtml(cert.title);
         let link = cert.url || `https://drive.google.com/file/d/${cert.id}/view`;
         return `<a class="cert-box" href="${link}" target="_blank" rel="noopener" aria-label="${texts.open}: ${title}">
-                    <i class='bx ${category.icon} cert-icon'></i>
+                    ${certSealHtml(cert, category)}
                     <div class="cert-info">
                         <div class="cert-meta">
                             ${cert.provider ? `<span class="cert-provider">${cert.provider}</span>` : ''}
