@@ -1,6 +1,14 @@
 /*========== certificates (Google Drive: Certificados/Diploma) ==========*/
 // generated from the public Drive folder; "id" is the Drive file id
+// use "url" instead of "id" for certificates with an official verification page
 const CERTIFICATES = [
+    {"title": "Claude Academy: Claude Platform 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/ed40ce084c3c62545741db5e1fb0f280"},
+    {"title": "Claude Academy: Introduction to Claude Tag", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/bc129ad75f0630fff5799bacbc3e8cf1"},
+    {"title": "Claude Academy: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/62bf87e6a5a8508b548c2bf55606b271"},
+    {"title": "Claude Academy: Claude Code 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/b18c981a59c3bb276076fb71812a5b1e"},
+    {"title": "Claude Academy: Introduction to Claude Cowork", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/0dfeba6ce657c30f56aa39bc888f04ea"},
+    {"title": "Claude Academy: Claude Code in action", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/63109ab258aa9a464cfe30eb4b609559"},
+    {"title": "Certificate of completion: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://verify.skilljar.com/c/ntieikzogm92"},
     {"title": "Canva - Create an e-book with AI support", "provider": "Alura", "category": "design", "degree": false, "id": "1lvQyOYXCnIwtNJ4hLEC2KK53FC2Chcn1"},
     {"title": "Canva - Create digital designs for social media", "provider": "Alura", "category": "design", "degree": false, "id": "1f3h6bPu2lQUVhRQgzA6k3y-ESSF1SNCW"},
     {"title": "Canva - Creating a portfolio, CV and personal card", "provider": "Alura", "category": "design", "degree": false, "id": "1yeBZ4SCY0u6KKAIy7qxvWjcECyd-n1vc"},
@@ -142,7 +150,7 @@ const CERTIFICATES = [
     {"title": "Mini-treinamento Pentest Mobile", "provider": "", "category": "other", "degree": false, "id": "15WM5gjjRucBpYU7T16OScwCNUxK-S8Ro"},
     {"title": "Selo Canva", "provider": "Canva", "category": "design", "degree": false, "id": "1qRgx4n5yar5-vH4AMoSXbLvdBQWio-uG"},
     {"title": "Criação de Apps Android-iOS-Web com Flutter - 5 Cursos em 1", "provider": "Udemy", "category": "flutter", "degree": false, "id": "1BirBF8J5E96uEc6KLLLt-o67kzPJ2pz9"},
-    {"title": "Inteligência Artificial Algoritmos Genéticos com Python", "provider": "Udemy", "category": "data", "degree": false, "id": "1l_mqSyT7BEs3GMZZ7Dk6qV_GyvkbNBrW"},
+    {"title": "Inteligência Artificial Algoritmos Genéticos com Python", "provider": "Udemy", "category": "ai", "degree": false, "id": "1l_mqSyT7BEs3GMZZ7Dk6qV_GyvkbNBrW"},
     {"title": "React Native com Hooks e Context API - Cadastro Completo!", "provider": "Udemy", "category": "react-native", "degree": false, "id": "1B6LAYlfkOvSxQhuY1r6MOoJxg60i74P5"},
     {"title": "Introdução à linguagem CSS", "provider": "Udemy", "category": "web", "degree": false, "id": "1wV5YFqscv_j7hKBSES8TWVAkbWSXXJx4"},
     {"title": "Introdução à linguagem HTML", "provider": "Udemy", "category": "web", "degree": false, "id": "1x7wn2yBjigmh_e4qA42idoN0dT6F48Mk"},
