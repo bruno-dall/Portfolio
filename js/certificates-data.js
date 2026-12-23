@@ -2,6 +2,9 @@
 // generated from the public Drive folder; "id" is the Drive file id
 // use "url" instead of "id" for certificates with an official verification page
 const CERTIFICATES = [
+    {"title": "Claude Academy: Model Context Protocol: Advanced topics", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/cc28e2c20bedc5bf22b8d6cec584f41e", "seal": "model-context-protocol-advanced-topics"},
+    {"title": "Claude Academy: Introduction to Model Context Protocol", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/92eb1639dd59272aa4c44763d7419763", "seal": "introduction-to-model-context-protocol"},
+    {"title": "Claude Academy: Build an MCP server", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/c8b3e4fc9c407046cf928e181cb6220e", "seal": "build-an-mcp-server"},
     {"title": "Claude Academy: Claude Platform 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/ed40ce084c3c62545741db5e1fb0f280", "seal": "claude-platform-101"},
     {"title": "Claude Academy: Introduction to Claude Tag", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/bc129ad75f0630fff5799bacbc3e8cf1", "seal": "introduction-to-claude-tag"},
     {"title": "Claude Academy: Claude 101", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/62bf87e6a5a8508b548c2bf55606b271", "seal": "claude-101"},

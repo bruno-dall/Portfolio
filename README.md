@@ -108,7 +108,7 @@ Os textos em inglês ficam no próprio `index.html`, e os textos em português, 
 | `degree` | `true` se for uma formação completa; senão, `false` |
 | `id` | ID do arquivo no Drive (o trecho entre `/d/` e `/view` do link) |
 | `url` | No lugar do `id`, quando houver página oficial de verificação |
-| `seal` | Opcional: nome da imagem do selo oficial em `images/seals/`, sem o `.webp` |
+| `seal` | Opcional: nome da imagem do selo oficial em `images/seals/`, sem o `.webp` (recortado do PDF, com fundo transparente) |
 
 Sem `seal`, o selo é escolhido pelo título, nas regras de `js/certificates-seals.js` (logo da tecnologia ou ícone do tema).
 
