@@ -830,6 +830,13 @@ span {
     color: #141413;
 }
 
+/* official badges show their own text, so they get more room */
+img.cert-seal {
+    flex-basis: 9.6rem;
+    width: 9.6rem;
+    height: 9.6rem;
+}
+
 /* cut-paper shape with a soft tint of the seal color */
 span.cert-seal {
     background: linear-gradient(rgba(255, 255, 255, .55), rgba(255, 255, 255, .55)) var(--seal);

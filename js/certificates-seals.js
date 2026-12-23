@@ -75,7 +75,7 @@ const certSeals = [
 
 function certSealHtml(cert, category) {
     if (cert.seal) {
-        return `<img class="cert-seal" src="images/seals/${cert.seal}.webp" alt="" width="64" height="64" loading="lazy">`;
+        return `<img class="cert-seal" src="images/seals/${cert.seal}.webp" alt="" width="96" height="96" loading="lazy">`;
     }
 
     let seal = certSeals.find(rule => rule.match.test(cert.title)) || { icon: category.icon, color: '#827dbd' };
