@@ -2,6 +2,7 @@
 // generated from the public Drive folder; "id" is the Drive file id
 // use "url" instead of "id" for certificates with an official verification page
 const CERTIFICATES = [
+    {"title": "Claude Academy: Deploying Claude Enterprise with confidence: The five decisions that shape your rollout", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/2dd75dbec3133a5cf97cc0c7931a8124", "seal": "deploying-claude-enterprise-with-confidence"},
     {"title": "Claude Academy: Model Context Protocol: Advanced topics", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/cc28e2c20bedc5bf22b8d6cec584f41e", "seal": "model-context-protocol-advanced-topics"},
     {"title": "Claude Academy: Introduction to Model Context Protocol", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/92eb1639dd59272aa4c44763d7419763", "seal": "introduction-to-model-context-protocol"},
     {"title": "Claude Academy: Build an MCP server", "provider": "Anthropic", "category": "ai", "degree": false, "url": "https://academy.claude.com/verify/c8b3e4fc9c407046cf928e181cb6220e", "seal": "build-an-mcp-server"},
